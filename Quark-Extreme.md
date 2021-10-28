@@ -1,0 +1,1 @@
+''Quark Extreme'' is a mod made by Pedro270707 in MCreator that aims to add multiple decorative blocks to Minecraft. Quark Extreme is unrelated to [https://www.quarkmod.net Quark], a mod created by Vazkii.

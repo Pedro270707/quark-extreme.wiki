@@ -1,0 +1,39 @@
+<h1>Welcome to the Official [[Quark Extreme]] Wiki!</h1>
+
+== [[Blocks]] ==
+=== Limestones ===
+* [[Limestones|Limestone]]
+* [[Limestones|Limestone Bricks]]
+* [[Stairs|Limestone Stairs]]
+* [[Slabs|Limestone Slab]]
+* [[Walls|Limestone Wall]]
+* [[Stairs|Limestone Stairs]]
+* [[Slabs|Limestone Brick Slab]]
+* [[Walls|Limestone Brick Wall]]
+* [[Stairs|Limestone Brick Stairs]]
+
+=== End ===
+* [[End Crustose]]
+* [[End Sugilite Blocks|End Sugilite Block]]
+* [[End Sugilite Blocks|End Sugilite Bricks]]
+* [[Slabs|End Sugilite Brick Slab]]
+* [[Walls|End Sugilite Brick Wall]]
+* [[Stairs|End Sugilite Brick Stairs]]
+
+=== Others ===
+* [[Asphalt]]
+* [[Clouds|Cloud]]
+* [[Clouds|Rain Cloud]]
+* [[Muds|Mud]]
+* [[Muds|Mud Bricks]]
+* [[Slabs|Mud Brick Slab]]
+* [[Walls|Mud Brick Wall]]
+* [[Stairs|Mud Brick Stairs]]
+* [[Shales|Shale]]
+* [[Shales|Shale Bricks]]
+* [[Crate]]
+
+== [[Items]] ==
+* [[Mudball]]
+* [[Tomato]]
+* [[Kitchen Knife]]

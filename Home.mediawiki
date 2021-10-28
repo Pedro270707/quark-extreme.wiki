@@ -32,6 +32,8 @@
 * [[Shales|Shale]]
 * [[Shales|Shale Bricks]]
 * [[Crate]]
+* [[Skyware Bricks]]
+* [[Solar Bricks]]
 
 == [[Items]] ==
 * [[Mudball]]

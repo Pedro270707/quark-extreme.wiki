@@ -1,3 +1,14 @@
-[[File:Limestone.png|16px]] '''Limestone''' is a yellow-colored sedimentary rock that has a similar generation from [https://minecraft.fandom.com/wiki/Granite Granite], [https://minecraft.fandom.com/wiki/Diorite Diorite] or [https://minecraft.fandom.com/wiki/Andesite Andesite].
+<img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> '''Limestone''' is a yellow-colored sedimentary rock that has a similar generation from [https://minecraft.fandom.com/wiki/Granite Granite], [https://minecraft.fandom.com/wiki/Diorite Diorite] or [https://minecraft.fandom.com/wiki/Andesite Andesite].
 
-'''Limestone Bricks''' are brick variants of Limestone blocks.
+<img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> '''Limestone Bricks''' are brick variants of Limestone blocks.
+
+== Obtaining ==
+=== Natural generation ===
+Limestone is naturally generated in the [https://minecraft.fandom.com/wiki/Overworld Overworld] replacing [https://minecraft.fandom.com/wiki/Stone stone] from Y coordinate 0 up to 100. It will attempt to generate 10 times per chunk, in blobs of approximately 20 blocks each.
+
+=== Breaking ===
+Limestone can be destroyed with any [https://minecraft.fandom.com/wiki/Pickaxe pickaxe]. If mined without a pickaxe, it drops nothing.
+
+<img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> Limestone has a hardness level of 1.5, while <img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> Limestone Bricks have a level of 2. Both Limestones have a blast resistance of 10.
+
+=== Crafting ===

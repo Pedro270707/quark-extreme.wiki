@@ -1,3 +1,3 @@
-'''Limestone''' is a yellow-colored sedimentary rock that has a similar generation from [https://minecraft.fandom.com/wiki/Granite Granite], [https://minecraft.fandom.com/wiki/Diorite Diorite] or [https://minecraft.fandom.com/wiki/Andesite Andesite].
+[[File:Limestone.png|16px]] '''Limestone''' is a yellow-colored sedimentary rock that has a similar generation from [https://minecraft.fandom.com/wiki/Granite Granite], [https://minecraft.fandom.com/wiki/Diorite Diorite] or [https://minecraft.fandom.com/wiki/Andesite Andesite].
 
 '''Limestone Bricks''' are brick variants of Limestone blocks.

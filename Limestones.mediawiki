@@ -12,3 +12,21 @@ Limestone can be destroyed with any [https://minecraft.fandom.com/wiki/Pickaxe p
 <img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> Limestone has a hardness level of 1.5, while <img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> Limestone Bricks have a level of 2. Both Limestones have a blast resistance of 10.
 
 === Crafting ===
+==== Used in ====
+'''Limestone:'''
+* Limestone Bricks
+<img src="https://media.discordapp.net/attachments/903771236516122624/903771510358040616/limestone_bricks_recipe.png">
+* Limestone Stairs
+<img src="https://media.discordapp.net/attachments/903771236516122624/903774309179359272/limestone_stairs_recipe.png">
+* Limestone Slab
+<img src="https://media.discordapp.net/attachments/903771236516122624/903774301856079892/limestone_slab_recipe.png">
+* Limestone Wall
+<img src="https://media.discordapp.net/attachments/903771236516122624/903774316490022922/limestone_wall_recipe.png">
+
+'''Limestone Bricks:'''
+* Limestone Brick Stairs:
+<img src="https://media.discordapp.net/attachments/903771236516122624/903774285246644254/limestone_brick_stairs_recipe.png">
+* Limestone Brick Slab:
+<img src="https://media.discordapp.net/attachments/903771236516122624/903774277537517638/limestone_brick_slab_recipe.png">
+* Limestone Brick Wall:
+<img src="https://media.discordapp.net/attachments/903771236516122624/903774293551349790/limestone_brick_wall_recipe.png">

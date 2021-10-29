@@ -4,8 +4,8 @@ __NOTOC__
 
 == [[Blocks]] ==
 === Limestones ===
-* [[Limestones|Limestone]]
-* [[Limestones|Limestone Bricks]]
+* <img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> [[Limestones|Limestone]]
+* <img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> [[Limestones|Limestone Bricks]]
 * [[Stairs|Limestone Stairs]]
 * [[Slabs|Limestone Slab]]
 * [[Walls|Limestone Wall]]

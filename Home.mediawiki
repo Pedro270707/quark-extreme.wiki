@@ -2,6 +2,8 @@ __NOTOC__
 <img src="https://media.discordapp.net/attachments/880812470464303116/903754729392312381/quark_extreme_no_bg_x3.png">
 <h1>Welcome to the Official [[Quark Extreme]] Wiki!</h1>
 
+Quark Extreme is a mod for Minecraft 1.16.5 that aims on varied decoration, including stairs, slabs and walls for the majority of the blocks. It also adds some other things to complement the blocks.
+
 == [[Blocks]] ==
 === Limestones ===
 * <img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> [[Limestones|Limestone]]

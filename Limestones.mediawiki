@@ -4,7 +4,7 @@
 
 == Obtaining ==
 === Natural generation ===
-Limestone is naturally generated in the [https://minecraft.fandom.com/wiki/Overworld Overworld] replacing [https://minecraft.fandom.com/wiki/Stone stone] from Y coordinate 0 up to 100. It will attempt to generate 10 times per chunk, in blobs of approximately 20 blocks each.
+<img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> Limestone is naturally generated in the [https://minecraft.fandom.com/wiki/Overworld Overworld] replacing [https://minecraft.fandom.com/wiki/Stone stone] from Y coordinate 0 up to 100. It will attempt to generate 10 times per chunk, in blobs of approximately 20 blocks each.
 
 === Breaking ===
 Limestone can be destroyed with any [https://minecraft.fandom.com/wiki/Pickaxe pickaxe]. If mined without a pickaxe, it drops nothing.

@@ -51,3 +51,4 @@ Limestones are purely decorative blocks, and can be used to create more decorati
 
 == Trivia ==
 * In real life, limestone is a common type of carbonate sedimentary rock composed mostly by calcite and aragonite, and forms when these minerals precipitate out of water containing dissolved calcium. Limestone often contains variable amounts of silica in the form of chert or siliceous skeletal fragments (such as sponge spicules, diatoms, or radiolarians).<ref>https://en.wikipedia.org/wiki/Limestone</ref>
+* <img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> Limestone was the first block to be added to the mod, with <img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> limestone bricks being the second.

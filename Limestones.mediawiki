@@ -1,6 +1,6 @@
-<img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> '''Limestone''' is a yellow-colored sedimentary rock that has a similar generation from [https://minecraft.fandom.com/wiki/Granite Granite], [https://minecraft.fandom.com/wiki/Diorite Diorite] or [https://minecraft.fandom.com/wiki/Andesite Andesite].
+<img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> '''Limestone''' is a yellow-colored sedimentary rock that has a similar generation from [https://minecraft.fandom.com/wiki/Granite granite], [https://minecraft.fandom.com/wiki/Diorite diorite] or [https://minecraft.fandom.com/wiki/Andesite andesite].
 
-<img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> '''Limestone Bricks''' are brick variants of Limestone blocks.
+<img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> '''Limestone bricks''' are brick variants of limestone blocks.
 
 == Obtaining ==
 === Natural generation ===
@@ -9,13 +9,21 @@ Limestone is naturally generated in the [https://minecraft.fandom.com/wiki/Overw
 === Breaking ===
 Limestone can be destroyed with any [https://minecraft.fandom.com/wiki/Pickaxe pickaxe]. If mined without a pickaxe, it drops nothing.
 
-<img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> Limestone has a hardness level of 1.5, while <img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> Limestone Bricks have a level of 2. Both Limestones have a blast resistance of 10.
+<img src="https://media.discordapp.net/attachments/900127724671238145/903756210761777192/limestone.png"> Limestone has a hardness level of 1.5, while <img src="https://media.discordapp.net/attachments/900127724671238145/903756219867602955/limestone_bricks.png"> limestone bricks have a level of 2. Both limestones have a blast resistance of 10.
 
 === Crafting ===
-==== Used in ====
-'''Limestone:'''
 * Limestone Bricks
 <img src="https://media.discordapp.net/attachments/903771236516122624/903771510358040616/limestone_bricks_recipe.png">
+
+=== Stonecutting ===
+* Limestone Bricks
+<img src="https://media.discordapp.net/attachments/903771236516122624/903793211842117662/limestone_bricks_stonecutting_recipe.png">
+
+== Usage ==
+Limestones are purely decorative blocks, and can be used to create more decorative blocks. Because of their high blast resistance, they may be a good alternative to stone.
+
+=== Crafting ingredient ===
+'''Limestone:'''
 * Limestone Stairs
 <img src="https://media.discordapp.net/attachments/903771236516122624/903774309179359272/limestone_stairs_recipe.png">
 * Limestone Slab
@@ -30,3 +38,16 @@ Limestone can be destroyed with any [https://minecraft.fandom.com/wiki/Pickaxe p
 <img src="https://media.discordapp.net/attachments/903771236516122624/903774277537517638/limestone_brick_slab_recipe.png">
 * Limestone Brick Wall:
 <img src="https://media.discordapp.net/attachments/903771236516122624/903774293551349790/limestone_brick_wall_recipe.png">
+
+=== Stonecutting ===
+* Limestone:
+<img src="https://media.discordapp.net/attachments/903771236516122624/903792750124761128/limestone_stonecutter_recipes.gif">
+* Limestone Bricks:
+<img src="https://media.discordapp.net/attachments/903771236516122624/903791248802983936/limestone_bricks_stonecutter_recipes.gif">
+
+== History ==
+'''v1.0.0'''
+* Added limestone and limestone bricks.
+
+== Trivia ==
+* In real life, limestone is a common type of carbonate sedimentary rock composed mostly by calcite and aragonite, and forms when these minerals precipitate out of water containing dissolved calcium. Limestone often contains variable amounts of silica in the form of chert or siliceous skeletal fragments (such as sponge spicules, diatoms, or radiolarians).<ref>https://en.wikipedia.org/wiki/Limestone</ref>
